@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T04:34:07+00:00",
+  "updatedAt": "2026-12-24T13:28:35+00:00",
   "source": "PlayStation Store Canada",
   "currency": "CAD",
   "deals": [
@@ -36,20 +36,20 @@
       "url": "https://store.playstation.com/en-ca/product/UP0006-PPSA32904_00-MADDENNFL27GAME0"
     },
     {
-      "title": "Call of Duty®: Modern Warfare® 4 - Vault Edition",
-      "discountPercent": 25,
-      "priceFormatted": "CAD $97.49",
-      "originalPriceFormatted": "CAD $97.49",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202605/2020/60be9c36b8646660dc80e99e50483eecb3f99df636adece1.png?w=54&thumb=true",
-      "url": "https://store.playstation.com/en-ca/product/UP0002-PPSA01649_00-CODMW4VAULT00001"
-    },
-    {
       "title": "NBA 2K27",
       "discountPercent": 60,
       "priceFormatted": "CAD $35.99",
       "originalPriceFormatted": "CAD $35.99",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202606/2913/4a31f711e2ff460cd44ad646983f36533278cea61f639be9.png?w=54&thumb=true",
       "url": "https://store.playstation.com/en-ca/product/UP1001-PPSA35889_00-NBA2K27000000000"
+    },
+    {
+      "title": "Call of Duty®: Modern Warfare® 4 - Vault Edition",
+      "discountPercent": 25,
+      "priceFormatted": "CAD $97.49",
+      "originalPriceFormatted": "CAD $97.49",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202605/2020/60be9c36b8646660dc80e99e50483eecb3f99df636adece1.png?w=54&thumb=true",
+      "url": "https://store.playstation.com/en-ca/product/UP0002-PPSA01649_00-CODMW4VAULT00001"
     },
     {
       "title": "Resident Evil Requiem",
@@ -68,14 +68,6 @@
       "url": "https://store.playstation.com/en-ca/product/EP0006-PPSA23566_00-BASEUFC6GAME0000"
     },
     {
-      "title": "BeamNG.drive",
-      "discountPercent": 20,
-      "priceFormatted": "CAD $26.79",
-      "originalPriceFormatted": "CAD $26.79",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202609/2516/4f7bccbd06cdd2bcb1abfe25179c31c12ea3b4cfae75b286.png?w=54&thumb=true",
-      "url": "https://store.playstation.com/en-ca/product/UP2483-PPSA30451_00-0410525202069743"
-    },
-    {
       "title": "Red Dead Redemption 2",
       "discountPercent": 75,
       "priceFormatted": "CAD $19.99",
@@ -84,12 +76,20 @@
       "url": "https://store.playstation.com/en-ca/product/UP1004-CUSA03041_00-REDEMPTIONFULL02"
     },
     {
-      "title": "Ghost of Yōtei™ Complete Edition",
-      "discountPercent": 29,
-      "priceFormatted": "CAD $63.89",
-      "originalPriceFormatted": "CAD $63.89",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202607/2723/890df32c227f619c5bd80e9f34ba2be53d0fea4b1615adee.png?w=54&thumb=true",
-      "url": "https://store.playstation.com/en-ca/product/UP9000-PPSA26344_00-GHOST2CE00000000"
+      "title": "007 First Light",
+      "discountPercent": 50,
+      "priceFormatted": "CAD $46.74",
+      "originalPriceFormatted": "CAD $46.74",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202612/1010/61681b0cacd2bd9c12339a6d90a0f870e1e97cce09b7c5b7.png?w=54&thumb=true",
+      "url": "https://store.playstation.com/en-ca/product/EP3969-PPSA11386_00-007FIRSTLIGHT000"
+    },
+    {
+      "title": "BeamNG.drive",
+      "discountPercent": 20,
+      "priceFormatted": "CAD $26.79",
+      "originalPriceFormatted": "CAD $26.79",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202609/2516/4f7bccbd06cdd2bcb1abfe25179c31c12ea3b4cfae75b286.png?w=54&thumb=true",
+      "url": "https://store.playstation.com/en-ca/product/UP2483-PPSA30451_00-0410525202069743"
     }
   ]
 }
