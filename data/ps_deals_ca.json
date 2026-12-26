@@ -1,16 +1,8 @@
 {
-  "updatedAt": "2026-12-25T22:34:59+00:00",
+  "updatedAt": "2026-12-26T05:00:03+00:00",
   "source": "PlayStation Store Canada",
   "currency": "CAD",
   "deals": [
-    {
-      "title": "NHL® 27 Standard Edition PS5",
-      "discountPercent": 60,
-      "priceFormatted": "CAD $35.99",
-      "originalPriceFormatted": "CAD $35.99",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202608/1018/a827d1bed1be70cf50cf10c9e85c8713ecb1610750da1198.png?w=54&thumb=true",
-      "url": "https://store.playstation.com/en-ca/product/UP0006-PPSA34063_00-NHL27STANDEDITON"
-    },
     {
       "title": "Call of Duty®: Modern Warfare® 4",
       "discountPercent": 30,
@@ -18,6 +10,14 @@
       "originalPriceFormatted": "CAD $62.99",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202605/1419/39e532d5d5a31d9113c7fa8f3e4c332af9428613efe01037.png?w=54&thumb=true",
       "url": "https://store.playstation.com/en-ca/product/UP0002-PPSA01649_00-CODMW4STANDARD01"
+    },
+    {
+      "title": "NHL® 27 Standard Edition PS5",
+      "discountPercent": 60,
+      "priceFormatted": "CAD $35.99",
+      "originalPriceFormatted": "CAD $35.99",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202608/1018/a827d1bed1be70cf50cf10c9e85c8713ecb1610750da1198.png?w=54&thumb=true",
+      "url": "https://store.playstation.com/en-ca/product/UP0006-PPSA34063_00-NHL27STANDEDITON"
     },
     {
       "title": "EA SPORTS FC™ 27 Standard Edition PS4 & PS5",
@@ -28,14 +28,6 @@
       "url": "https://store.playstation.com/en-ca/product/UP0006-PPSA34015_00-27STANDARDBUNDLE"
     },
     {
-      "title": "EA SPORTS™ Madden NFL 27",
-      "discountPercent": 60,
-      "priceFormatted": "CAD $35.99",
-      "originalPriceFormatted": "CAD $35.99",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0413/2c4b3ce67a7b36622175af492fab42b24da0ffe65da6f489.png?w=54&thumb=true",
-      "url": "https://store.playstation.com/en-ca/product/UP0006-PPSA32904_00-MADDENNFL27GAME0"
-    },
-    {
       "title": "NBA 2K27",
       "discountPercent": 60,
       "priceFormatted": "CAD $35.99",
@@ -44,12 +36,44 @@
       "url": "https://store.playstation.com/en-ca/product/UP1001-PPSA35889_00-NBA2K27000000000"
     },
     {
+      "title": "EA SPORTS™ Madden NFL 27",
+      "discountPercent": 60,
+      "priceFormatted": "CAD $35.99",
+      "originalPriceFormatted": "CAD $35.99",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0413/2c4b3ce67a7b36622175af492fab42b24da0ffe65da6f489.png?w=54&thumb=true",
+      "url": "https://store.playstation.com/en-ca/product/UP0006-PPSA32904_00-MADDENNFL27GAME0"
+    },
+    {
+      "title": "BeamNG.drive",
+      "discountPercent": 20,
+      "priceFormatted": "CAD $26.79",
+      "originalPriceFormatted": "CAD $26.79",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202609/2516/4f7bccbd06cdd2bcb1abfe25179c31c12ea3b4cfae75b286.png?w=54&thumb=true",
+      "url": "https://store.playstation.com/en-ca/product/UP2483-PPSA30451_00-0410525202069743"
+    },
+    {
       "title": "Call of Duty®: Modern Warfare® 4 - Vault Edition",
       "discountPercent": 25,
       "priceFormatted": "CAD $97.49",
       "originalPriceFormatted": "CAD $97.49",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202605/2020/60be9c36b8646660dc80e99e50483eecb3f99df636adece1.png?w=54&thumb=true",
       "url": "https://store.playstation.com/en-ca/product/UP0002-PPSA01649_00-CODMW4VAULT00001"
+    },
+    {
+      "title": "Resident Evil Requiem",
+      "discountPercent": 43,
+      "priceFormatted": "CAD $54.14",
+      "originalPriceFormatted": "CAD $54.14",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202512/1205/79661d7a2bdb9784749b4e57e1456ca89f7ac7bed8615aee.png?w=54&thumb=true",
+      "url": "https://store.playstation.com/en-ca/product/UP0102-PPSA30803_00-REREQUIEM0000000"
+    },
+    {
+      "title": "Ghost of Yōtei™ Complete Edition",
+      "discountPercent": 29,
+      "priceFormatted": "CAD $63.89",
+      "originalPriceFormatted": "CAD $63.89",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202607/2723/890df32c227f619c5bd80e9f34ba2be53d0fea4b1615adee.png?w=54&thumb=true",
+      "url": "https://store.playstation.com/en-ca/product/UP9000-PPSA26344_00-GHOST2CE00000000"
     },
     {
       "title": "UFC® 6",
@@ -66,30 +90,6 @@
       "originalPriceFormatted": "CAD $46.74",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202612/1010/61681b0cacd2bd9c12339a6d90a0f870e1e97cce09b7c5b7.png?w=54&thumb=true",
       "url": "https://store.playstation.com/en-ca/product/EP3969-PPSA11386_00-007FIRSTLIGHT000"
-    },
-    {
-      "title": "Resident Evil Requiem",
-      "discountPercent": 43,
-      "priceFormatted": "CAD $54.14",
-      "originalPriceFormatted": "CAD $54.14",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202512/1205/79661d7a2bdb9784749b4e57e1456ca89f7ac7bed8615aee.png?w=54&thumb=true",
-      "url": "https://store.playstation.com/en-ca/product/UP0102-PPSA30803_00-REREQUIEM0000000"
-    },
-    {
-      "title": "Red Dead Redemption 2",
-      "discountPercent": 75,
-      "priceFormatted": "CAD $19.99",
-      "originalPriceFormatted": "CAD $19.99",
-      "imageUrl": "https://image.api.playstation.com/cdn/UP1004/CUSA03041_00/Hpl5MtwQgOVF9vJqlfui6SDB5Jl4oBSq.png?w=54&thumb=true",
-      "url": "https://store.playstation.com/en-ca/product/UP1004-CUSA03041_00-REDEMPTIONFULL02"
-    },
-    {
-      "title": "BeamNG.drive",
-      "discountPercent": 20,
-      "priceFormatted": "CAD $26.79",
-      "originalPriceFormatted": "CAD $26.79",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202609/2516/4f7bccbd06cdd2bcb1abfe25179c31c12ea3b4cfae75b286.png?w=54&thumb=true",
-      "url": "https://store.playstation.com/en-ca/product/UP2483-PPSA30451_00-0410525202069743"
     }
   ]
 }
