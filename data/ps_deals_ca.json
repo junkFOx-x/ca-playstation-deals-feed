@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T21:30:38+00:00",
+  "updatedAt": "2026-12-27T04:49:41+00:00",
   "source": "PlayStation Store Canada",
   "currency": "CAD",
   "deals": [
@@ -52,6 +52,14 @@
       "url": "https://store.playstation.com/en-ca/product/UP2483-PPSA30451_00-0410525202069743"
     },
     {
+      "title": "Call of Duty®: Modern Warfare® 4 - Vault Edition",
+      "discountPercent": 25,
+      "priceFormatted": "CAD $97.49",
+      "originalPriceFormatted": "CAD $97.49",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202605/2020/60be9c36b8646660dc80e99e50483eecb3f99df636adece1.png?w=54&thumb=true",
+      "url": "https://store.playstation.com/en-ca/product/UP0002-PPSA01649_00-CODMW4VAULT00001"
+    },
+    {
       "title": "UFC® 6",
       "discountPercent": 50,
       "priceFormatted": "CAD $44.99",
@@ -68,14 +76,6 @@
       "url": "https://store.playstation.com/en-ca/product/EP3969-PPSA11386_00-007FIRSTLIGHT000"
     },
     {
-      "title": "Call of Duty®: Modern Warfare® 4 - Vault Edition",
-      "discountPercent": 25,
-      "priceFormatted": "CAD $97.49",
-      "originalPriceFormatted": "CAD $97.49",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202605/2020/60be9c36b8646660dc80e99e50483eecb3f99df636adece1.png?w=54&thumb=true",
-      "url": "https://store.playstation.com/en-ca/product/UP0002-PPSA01649_00-CODMW4VAULT00001"
-    },
-    {
       "title": "Resident Evil Requiem",
       "discountPercent": 43,
       "priceFormatted": "CAD $54.14",
@@ -84,12 +84,12 @@
       "url": "https://store.playstation.com/en-ca/product/UP0102-PPSA30803_00-REREQUIEM0000000"
     },
     {
-      "title": "Red Dead Redemption 2",
-      "discountPercent": 75,
-      "priceFormatted": "CAD $19.99",
-      "originalPriceFormatted": "CAD $19.99",
-      "imageUrl": "https://image.api.playstation.com/cdn/UP1004/CUSA03041_00/Hpl5MtwQgOVF9vJqlfui6SDB5Jl4oBSq.png?w=54&thumb=true",
-      "url": "https://store.playstation.com/en-ca/product/UP1004-CUSA03041_00-REDEMPTIONFULL02"
+      "title": "Ghost of Yōtei™ Complete Edition",
+      "discountPercent": 29,
+      "priceFormatted": "CAD $63.89",
+      "originalPriceFormatted": "CAD $63.89",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202607/2723/890df32c227f619c5bd80e9f34ba2be53d0fea4b1615adee.png?w=54&thumb=true",
+      "url": "https://store.playstation.com/en-ca/product/UP9000-PPSA26344_00-GHOST2CE00000000"
     }
   ]
 }
