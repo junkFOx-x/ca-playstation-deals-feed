@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T21:57:46+00:00",
+  "updatedAt": "2026-12-28T05:16:30+00:00",
   "source": "PlayStation Store Canada",
   "currency": "CAD",
   "deals": [
@@ -76,20 +76,20 @@
       "url": "https://store.playstation.com/en-ca/product/UP0002-PPSA01649_00-CODMW4VAULT00001"
     },
     {
-      "title": "Resident Evil Requiem",
-      "discountPercent": 43,
-      "priceFormatted": "CAD $54.14",
-      "originalPriceFormatted": "CAD $54.14",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202512/1205/79661d7a2bdb9784749b4e57e1456ca89f7ac7bed8615aee.png?w=54&thumb=true",
-      "url": "https://store.playstation.com/en-ca/product/UP0102-PPSA30803_00-REREQUIEM0000000"
-    },
-    {
       "title": "Ghost of Yōtei™ Complete Edition",
       "discountPercent": 29,
       "priceFormatted": "CAD $63.89",
       "originalPriceFormatted": "CAD $63.89",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202607/2723/890df32c227f619c5bd80e9f34ba2be53d0fea4b1615adee.png?w=54&thumb=true",
       "url": "https://store.playstation.com/en-ca/product/UP9000-PPSA26344_00-GHOST2CE00000000"
+    },
+    {
+      "title": "Resident Evil Requiem",
+      "discountPercent": 43,
+      "priceFormatted": "CAD $54.14",
+      "originalPriceFormatted": "CAD $54.14",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202512/1205/79661d7a2bdb9784749b4e57e1456ca89f7ac7bed8615aee.png?w=54&thumb=true",
+      "url": "https://store.playstation.com/en-ca/product/UP0102-PPSA30803_00-REREQUIEM0000000"
     }
   ]
 }
