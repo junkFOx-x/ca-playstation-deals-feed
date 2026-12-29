@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T01:34:21+00:00",
+  "updatedAt": "2026-12-29T14:43:19+00:00",
   "source": "PlayStation Store Canada",
   "currency": "CAD",
   "deals": [
@@ -68,20 +68,20 @@
       "url": "https://store.playstation.com/en-ca/product/EP0006-PPSA23566_00-BASEUFC6GAME0000"
     },
     {
-      "title": "Call of Duty®: Modern Warfare® 4 - Vault Edition",
-      "discountPercent": 25,
-      "priceFormatted": "CAD $97.49",
-      "originalPriceFormatted": "CAD $97.49",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202605/2020/60be9c36b8646660dc80e99e50483eecb3f99df636adece1.png?w=54&thumb=true",
-      "url": "https://store.playstation.com/en-ca/product/UP0002-PPSA01649_00-CODMW4VAULT00001"
-    },
-    {
       "title": "Ghost of Yōtei™ Complete Edition",
       "discountPercent": 29,
       "priceFormatted": "CAD $63.89",
       "originalPriceFormatted": "CAD $63.89",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202607/2723/890df32c227f619c5bd80e9f34ba2be53d0fea4b1615adee.png?w=54&thumb=true",
       "url": "https://store.playstation.com/en-ca/product/UP9000-PPSA26344_00-GHOST2CE00000000"
+    },
+    {
+      "title": "Call of Duty®: Modern Warfare® 4 - Vault Edition",
+      "discountPercent": 25,
+      "priceFormatted": "CAD $97.49",
+      "originalPriceFormatted": "CAD $97.49",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202605/2020/60be9c36b8646660dc80e99e50483eecb3f99df636adece1.png?w=54&thumb=true",
+      "url": "https://store.playstation.com/en-ca/product/UP0002-PPSA01649_00-CODMW4VAULT00001"
     },
     {
       "title": "Resident Evil Requiem",
