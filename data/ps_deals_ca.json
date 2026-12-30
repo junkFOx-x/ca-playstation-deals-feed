@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T05:28:38+00:00",
+  "updatedAt": "2026-12-30T13:50:40+00:00",
   "source": "PlayStation Store Canada",
   "currency": "CAD",
   "deals": [
@@ -44,20 +44,20 @@
       "url": "https://store.playstation.com/en-ca/product/UP0006-PPSA32904_00-MADDENNFL27GAME0"
     },
     {
-      "title": "BeamNG.drive",
-      "discountPercent": 20,
-      "priceFormatted": "CAD $26.79",
-      "originalPriceFormatted": "CAD $26.79",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202609/2516/4f7bccbd06cdd2bcb1abfe25179c31c12ea3b4cfae75b286.png?w=54&thumb=true",
-      "url": "https://store.playstation.com/en-ca/product/UP2483-PPSA30451_00-0410525202069743"
-    },
-    {
       "title": "007 First Light",
       "discountPercent": 50,
       "priceFormatted": "CAD $46.74",
       "originalPriceFormatted": "CAD $46.74",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202612/1010/61681b0cacd2bd9c12339a6d90a0f870e1e97cce09b7c5b7.png?w=54&thumb=true",
       "url": "https://store.playstation.com/en-ca/product/EP3969-PPSA11386_00-007FIRSTLIGHT000"
+    },
+    {
+      "title": "BeamNG.drive",
+      "discountPercent": 20,
+      "priceFormatted": "CAD $26.79",
+      "originalPriceFormatted": "CAD $26.79",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202609/2516/4f7bccbd06cdd2bcb1abfe25179c31c12ea3b4cfae75b286.png?w=54&thumb=true",
+      "url": "https://store.playstation.com/en-ca/product/UP2483-PPSA30451_00-0410525202069743"
     },
     {
       "title": "UFC® 6",
