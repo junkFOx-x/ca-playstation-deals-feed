@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T23:16:01+00:00",
+  "updatedAt": "2027-01-01T05:51:18+00:00",
   "source": "PlayStation Store Canada",
   "currency": "CAD",
   "deals": [
@@ -84,12 +84,12 @@
       "url": "https://store.playstation.com/en-ca/product/UP9000-PPSA26344_00-GHOST2CE00000000"
     },
     {
-      "title": "Call of Duty®: Modern Warfare® 4 - Vault Edition",
+      "title": "Marvel’s Wolverine Digital Deluxe Edition",
       "discountPercent": 25,
-      "priceFormatted": "CAD $97.49",
-      "originalPriceFormatted": "CAD $97.49",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202605/2020/60be9c36b8646660dc80e99e50483eecb3f99df636adece1.png?w=54&thumb=true",
-      "url": "https://store.playstation.com/en-ca/product/UP0002-PPSA01649_00-CODMW4VAULT00001"
+      "priceFormatted": "CAD $74.99",
+      "originalPriceFormatted": "CAD $74.99",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202605/2221/ed6fe87bbc1845f1ddba4e5bd95b55e76c4fe4a8b2e843da.png?w=54&thumb=true",
+      "url": "https://store.playstation.com/en-ca/product/UP9000-PPSA03671_00-WOLVERINEDELUXE0"
     }
   ]
 }
