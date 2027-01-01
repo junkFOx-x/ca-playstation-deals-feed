@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T05:51:18+00:00",
+  "updatedAt": "2027-01-01T14:40:46+00:00",
   "source": "PlayStation Store Canada",
   "currency": "CAD",
   "deals": [
@@ -44,6 +44,22 @@
       "url": "https://store.playstation.com/en-ca/product/UP0006-PPSA32904_00-MADDENNFL27GAME0"
     },
     {
+      "title": "NHL® 27 - NHL POINTS 6250",
+      "discountPercent": 15,
+      "priceFormatted": "CAD $56.94",
+      "originalPriceFormatted": "CAD $56.94",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202608/1415/0b864d7628790716fa6aa24dc893480683f444fa76842e7f.png?w=54&thumb=true",
+      "url": "https://store.playstation.com/en-ca/product/UP0006-PPSA34063_00-NHL27POINTS06250"
+    },
+    {
+      "title": "NHL® 27 - NHL POINTS 3000",
+      "discountPercent": 15,
+      "priceFormatted": "CAD $28.46",
+      "originalPriceFormatted": "CAD $28.46",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202608/1415/baa5d5e3a5850eaec6fd04ac0c65deb27537c70de5f4a70a.png?w=54&thumb=true",
+      "url": "https://store.playstation.com/en-ca/product/UP0006-PPSA34063_00-NHL27POINTS03000"
+    },
+    {
       "title": "007 First Light",
       "discountPercent": 50,
       "priceFormatted": "CAD $46.74",
@@ -74,22 +90,6 @@
       "originalPriceFormatted": "CAD $54.14",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202512/1205/79661d7a2bdb9784749b4e57e1456ca89f7ac7bed8615aee.png?w=54&thumb=true",
       "url": "https://store.playstation.com/en-ca/product/UP0102-PPSA30803_00-REREQUIEM0000000"
-    },
-    {
-      "title": "Ghost of Yōtei™ Complete Edition",
-      "discountPercent": 29,
-      "priceFormatted": "CAD $63.89",
-      "originalPriceFormatted": "CAD $63.89",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202607/2723/890df32c227f619c5bd80e9f34ba2be53d0fea4b1615adee.png?w=54&thumb=true",
-      "url": "https://store.playstation.com/en-ca/product/UP9000-PPSA26344_00-GHOST2CE00000000"
-    },
-    {
-      "title": "Marvel’s Wolverine Digital Deluxe Edition",
-      "discountPercent": 25,
-      "priceFormatted": "CAD $74.99",
-      "originalPriceFormatted": "CAD $74.99",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202605/2221/ed6fe87bbc1845f1ddba4e5bd95b55e76c4fe4a8b2e843da.png?w=54&thumb=true",
-      "url": "https://store.playstation.com/en-ca/product/UP9000-PPSA03671_00-WOLVERINEDELUXE0"
     }
   ]
 }
