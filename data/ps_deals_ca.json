@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T05:17:12+00:00",
+  "updatedAt": "2027-01-02T13:14:08+00:00",
   "source": "PlayStation Store Canada",
   "currency": "CAD",
   "deals": [
@@ -28,12 +28,20 @@
       "url": "https://store.playstation.com/en-ca/product/UP0006-PPSA34015_00-27STANDARDBUNDLE"
     },
     {
-      "title": "EA SPORTS™ Madden NFL 27",
-      "discountPercent": 60,
-      "priceFormatted": "CAD $35.99",
-      "originalPriceFormatted": "CAD $35.99",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0413/2c4b3ce67a7b36622175af492fab42b24da0ffe65da6f489.png?w=54&thumb=true",
-      "url": "https://store.playstation.com/en-ca/product/UP0006-PPSA32904_00-MADDENNFL27GAME0"
+      "title": "NHL® 27 - NHL POINTS 20000",
+      "discountPercent": 20,
+      "priceFormatted": "CAD $159.99",
+      "originalPriceFormatted": "CAD $159.99",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202608/1415/0bf029abdf5554bbf069df1ab876cc1d5a688b9d59c73da0.png?w=54&thumb=true",
+      "url": "https://store.playstation.com/en-ca/product/UP0006-PPSA34063_00-NHL27POINTS20000"
+    },
+    {
+      "title": "NHL® 27 - NHL POINTS 6250",
+      "discountPercent": 15,
+      "priceFormatted": "CAD $56.94",
+      "originalPriceFormatted": "CAD $56.94",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202608/1415/0b864d7628790716fa6aa24dc893480683f444fa76842e7f.png?w=54&thumb=true",
+      "url": "https://store.playstation.com/en-ca/product/UP0006-PPSA34063_00-NHL27POINTS06250"
     },
     {
       "title": "NBA 2K27",
@@ -44,12 +52,12 @@
       "url": "https://store.playstation.com/en-ca/product/UP1001-PPSA35889_00-NBA2K27000000000"
     },
     {
-      "title": "NHL® 27 - NHL POINTS 6250",
-      "discountPercent": 15,
-      "priceFormatted": "CAD $56.94",
-      "originalPriceFormatted": "CAD $56.94",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202608/1415/0b864d7628790716fa6aa24dc893480683f444fa76842e7f.png?w=54&thumb=true",
-      "url": "https://store.playstation.com/en-ca/product/UP0006-PPSA34063_00-NHL27POINTS06250"
+      "title": "EA SPORTS™ Madden NFL 27",
+      "discountPercent": 60,
+      "priceFormatted": "CAD $35.99",
+      "originalPriceFormatted": "CAD $35.99",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0413/2c4b3ce67a7b36622175af492fab42b24da0ffe65da6f489.png?w=54&thumb=true",
+      "url": "https://store.playstation.com/en-ca/product/UP0006-PPSA32904_00-MADDENNFL27GAME0"
     },
     {
       "title": "NHL® 27 - NHL POINTS 3000",
@@ -68,12 +76,12 @@
       "url": "https://store.playstation.com/en-ca/product/EP3969-PPSA11386_00-007FIRSTLIGHT000"
     },
     {
-      "title": "UFC® 6",
-      "discountPercent": 50,
-      "priceFormatted": "CAD $44.99",
-      "originalPriceFormatted": "CAD $44.99",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202604/2216/83baec5746075ec3e379c096dfe68111095c91cb7139a633.png?w=54&thumb=true",
-      "url": "https://store.playstation.com/en-ca/product/EP0006-PPSA23566_00-BASEUFC6GAME0000"
+      "title": "NHL® 27 - NHL POINTS 13000",
+      "discountPercent": 20,
+      "priceFormatted": "CAD $106.79",
+      "originalPriceFormatted": "CAD $106.79",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202608/1415/bb605bc89ee4389d0683296f70098294ed25cf0b115150c3.png?w=54&thumb=true",
+      "url": "https://store.playstation.com/en-ca/product/UP0006-PPSA34063_00-NHL27POINTS13000"
     },
     {
       "title": "BeamNG.drive",
@@ -82,14 +90,6 @@
       "originalPriceFormatted": "CAD $26.79",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202609/2516/4f7bccbd06cdd2bcb1abfe25179c31c12ea3b4cfae75b286.png?w=54&thumb=true",
       "url": "https://store.playstation.com/en-ca/product/UP2483-PPSA30451_00-0410525202069743"
-    },
-    {
-      "title": "Red Dead Redemption 2",
-      "discountPercent": 75,
-      "priceFormatted": "CAD $19.99",
-      "originalPriceFormatted": "CAD $19.99",
-      "imageUrl": "https://image.api.playstation.com/cdn/UP1004/CUSA03041_00/Hpl5MtwQgOVF9vJqlfui6SDB5Jl4oBSq.png?w=54&thumb=true",
-      "url": "https://store.playstation.com/en-ca/product/UP1004-CUSA03041_00-REDEMPTIONFULL02"
     }
   ]
 }
